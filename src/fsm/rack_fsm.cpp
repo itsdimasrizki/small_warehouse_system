@@ -24,7 +24,7 @@ void RackFSM::applyRgbColors(SystemState &state) {
         }
     }
 }
-
+  
 void RackFSM::update(SystemState &state) {
     int occupiedCount = 0;
     int totalItems = 0;
