@@ -5,7 +5,7 @@ RackFSM::RackFSM(RgbIndicator &rgbIndicator, const float* customThresholds)
       thresholds(customThresholds ? customThresholds : RACK_THRESHOLDS_CM)
 {
 }
-
+ 
 void RackFSM::begin() {
     for (uint8_t i = 0; i < FLOOR_COUNT; i++) {
         rgb.setRed(i); // Inisialisasi awal rak kosong: MERAH
